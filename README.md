@@ -4,5 +4,3 @@ Welcome to the Kelso's Meats Landing Page project! This single-page web applicat
 
 [Visit Kelso's Meats Website](https://www.kelsosmeats.com/)
 
-![Kelsos Meats Screenshot](./src/assets/images/screenshot.png)
-

@@ -4,7 +4,6 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import Footer from './components/Footer';
 import OurStory from './components/OurStory';
-import { background } from './features/backgroundLoop';
 import { bgImages } from './assets/bgImages';
 
 function App() {

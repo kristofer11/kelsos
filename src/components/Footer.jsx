@@ -1,6 +1,4 @@
-import { Navbar, Nav } from 'react-bootstrap'
 import MapComponent from '../components/Map';
-import FbLogo from '../assets/images/facebook.svg';
 
 const Footer = () => {
     return (
@@ -14,7 +12,7 @@ const Footer = () => {
             <div className='contactDiv' id='contactDiv'>
 
                 <div className='addressDiv'>
-                    <h4><strong>Kelso's Kustom Meats</strong></h4>
+                    <h4><strong>Kelso&apos;s Kustom Meats</strong></h4>
                     <p>216 Maple Ave. </p>
                     <p>Snohomish, WA 98290</p>
                     <p>Phone: <a href='tel: 360-568-3065'>(360) 568-3065</a></p>
@@ -43,10 +41,10 @@ const Footer = () => {
                     }}
                 >
                     Website by {' '}
-                    <a href='https://krishvattum.com' target='_blank' className='krisLink'>
+                    <a href='https://krishvattum.com' target='_blank' rel="noopener noreferrer" className='krisLink'>
                         Kris Hvattum{' '}
                     </a>
-                    2023
+                    2026
                 </p>
             </div>
         </footer>

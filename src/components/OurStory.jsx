@@ -1,8 +1,5 @@
 import Liam from '../assets/images/liam-cropped.png';
 import Phone from '../assets/images/icons8-phone.svg';
-import Pig from '../assets/images/pignobg.png';
-import Chicken from '../assets/images/chickennobg.png';
-import Cow from '../assets/images/cownobg.png';
 
 const OurStory = () => {
     return (

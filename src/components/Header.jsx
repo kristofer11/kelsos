@@ -42,7 +42,6 @@ const Header = () => {
                         </Nav.Link>
                         <Nav.Link href='https://www.facebook.com/profile.php?id=100054302299730' target='_blank' >
                             <animated.div style={animatedStyle}>
-
                                 <img
                                     src={FbLogo}
                                     width='45'
